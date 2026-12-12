@@ -3,23 +3,19 @@ import { motion } from "framer-motion";
 const groups = [
   {
     title: "Data & Analytics",
-    skills: ["SQL", "Python", "Excel / Google Sheets", "Data Cleaning & Validation", "Data Visualization", "Dashboard Development", "Automated Reporting"],
+    skills: ["SQL", "Python", "Excel", "Google Sheets", "Data Cleaning & Validation", "Automated Reporting", "Dashboarding", "Power BI", "Qlik Sense"],
   },
   {
-    title: "Databases",
-    skills: ["PostgreSQL", "MySQL"],
+    title: "Databases & Backend",
+    skills: ["PostgreSQL", "MySQL", "Node.js", "Express.js", "REST APIs"],
   },
   {
-    title: "Programming & Backend",
-    skills: ["Python", "JavaScript", "Node.js", "Express.js", "REST APIs"],
+    title: "Version Control & Development",
+    skills: ["Git", "GitHub", "VS Code", "Postico 2", "React.js", "Tailwind CSS"],
   },
   {
-    title: "Frontend",
-    skills: ["React.js", "HTML5", "CSS3", "Tailwind CSS"],
-  },
-  {
-    title: "Automation & AI",
-    skills: ["Google Apps Script", "Google Workspace", "Web Scraping", "Data Pipelines", "OpenRouter", "Model Context Protocol (MCP)", "LLM Integration", "Prompt Engineering"],
+    title: "Automation & AI Tools",
+    skills: ["Google Apps Script", "Google Workspace", "Web Scraping", "OpenRouter", "MCP", "Prompt Engineering"],
   },
 ];
 

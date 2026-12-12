@@ -4,8 +4,8 @@ import { FaLinkedin } from "react-icons/fa";
 
 const metrics = [
   { value: "Data Analyst", label: "SQL, Python, Reporting, Automation" },
-  { value: "3 Roles", label: "Analytics, Dev, Support" },
-  { value: "MCA", label: "IIT Patna & IIIT Ranchi" },
+  { value: "4 Roles", label: "Analytics, AI Quality, Dev, Support" },
+  { value: "MCA", label: "IIT Patna & IIIT Ranchi | 8.85 CPI" },
 ];
 
 export default function Hero() {
@@ -25,8 +25,8 @@ export default function Hero() {
             Hi, I&apos;m Rohit Prasad. I build data pipelines, dashboards, automation, and AI-powered applications.
           </h1>
           <p className="muted-copy mt-6 text-base sm:text-lg max-w-2xl">
-            Data Analyst with hands-on experience in data pipelines, data cleaning, reporting, dashboard development, and
-            workflow automation. I also bring a strong backend foundation for building data-driven applications.
+            Data Analyst experienced in automating data pipelines, cleaning and validating datasets, and building
+            dashboards for operational and cost metrics. I also bring a strong backend foundation for data-driven apps.
           </p>
 
           <div className="mt-8 flex flex-col sm:flex-row gap-3">
@@ -73,7 +73,7 @@ export default function Hero() {
               <div className="absolute left-4 right-4 bottom-4 panel bg-slate-950/86 p-4">
                 <p className="text-xs font-bold uppercase tracking-[0.18em] text-sky-300">Recent focus</p>
                 <p className="mt-2 text-sm text-slate-200">
-                  Building data-driven solutions with SQL, Python, React.js, Node.js, PostgreSQL, OpenRouter, and MCP.
+                  Building data-driven solutions with SQL, Python, Power BI, Qlik Sense, React.js, Node.js, PostgreSQL, and MCP.
                 </p>
               </div>
             </div>

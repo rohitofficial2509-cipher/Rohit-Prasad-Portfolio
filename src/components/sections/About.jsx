@@ -5,24 +5,24 @@ const strengths = [
   {
     icon: FiCpu,
     title: "Data Analysis & Automation",
-    copy: "Turning raw data into reports, dashboards, and workflow improvements using SQL, Python, and Google Workspace.",
+      copy: "Turning raw data into validated datasets, reports, dashboards, and workflow improvements using SQL, Python, Power BI, and Qlik Sense.",
   },
   {
     icon: FiServer,
     title: "Backend & Data Apps",
-    copy: "Designing modular Express.js backends, normalized PostgreSQL schemas, and data-driven APIs.",
+      copy: "Designing modular Express.js backends, normalized PostgreSQL schemas, and data-driven APIs for reliable reporting.",
   },
   {
     icon: FiZap,
     title: "Automation & Systems Support",
-    copy: "Streamlining operations with Google Apps Script automation and enterprise application support.",
+      copy: "Streamlining operations with Google Apps Script automation, real-time validation, and enterprise application support.",
   },
 ];
 
 const outcomes = [
-  "Hands-on experience in data pipelines, data cleaning, reporting, dashboard development, and workflow automation.",
-  "Built healthcare data management systems with Node.js, Express.js, and PostgreSQL.",
-  "Strong software engineering foundation for building data-driven applications and end-to-end automations.",
+  "Saved 15+ staff hours per week and reduced clinic data-entry errors by 18% through automation and validation.",
+  "Built healthcare data management systems with Node.js, Express.js, PostgreSQL, and structured reporting workflows.",
+  "Evaluated AI-generated outputs for accuracy, relevance, factual consistency, and adherence to task guidelines.",
 ];
 
 export default function About() {
@@ -48,10 +48,9 @@ export default function About() {
             transition={{ duration: 0.5, delay: 0.1 }}
           >
             <p className="muted-copy text-lg">
-              I am a Data Analyst with hands-on experience in data pipelines, data cleaning, reporting, dashboard
-              development, and workflow automation.
-              I also have a strong software engineering and backend foundation, allowing me to build data-driven
-              applications and automate end-to-end workflows.
+              I am a Data Analyst experienced in automating data pipelines, cleaning and validating datasets, and
+              building dashboards for operational and cost metrics. I also have a strong software engineering and
+              backend foundation for building data-driven applications and reliable end-to-end workflows.
             </p>
             <div className="panel p-5 sm:p-6">
               <h3 className="text-lg font-black text-white">What I bring</h3>

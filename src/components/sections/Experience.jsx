@@ -3,6 +3,17 @@ import { FiBriefcase, FiCalendar, FiMapPin } from "react-icons/fi";
 
 const roles = [
   {
+    title: "AI Quality Analyst (Contract)",
+    company: "Turing",
+    period: "Sep 2026 - Nov 2026",
+    location: "Remote",
+    summary: "Evaluated AI-generated outputs against analytical and quality standards.",
+    bullets: [
+      "Evaluated AI-generated outputs for accuracy, relevance, factual consistency, and adherence to structured task guidelines.",
+      "Applied analytical rubric criteria to identify edge cases, hallucinations, and quality gaps, supporting reliable model performance.",
+    ],
+  },
+  {
     title: "Junior Software Developer",
     company: "Study Buddy",
     period: "Jul 2026 - Aug 2026",
@@ -10,24 +21,22 @@ const roles = [
     summary:
       "Developed AI-powered software applications and database-driven solutions.",
     bullets: [
-      "Developed AI-powered software applications using Python and modern web technologies.",
-      "Designed and implemented RESTful backend services using Node.js and Express.js.",
-      "Integrated OpenRouter and Model Context Protocol (MCP).",
-      "Developed React.js interfaces and managed PostgreSQL databases.",
-      "Collaborated using Git, GitHub, npm, VS Code, Claude Code, and Codex CLI.",
+      "Built and maintained a data pipeline for a UK job-search workflow, extracting, structuring, cleaning, and validating job-application records for downstream reporting.",
+      "Developed an interactive React.js dashboard visualizing job-application activity and cost metrics.",
+      "Built backend data APIs with Node.js and Express.js plus PostgreSQL queries for structured data retrieval and reporting.",
     ],
   },
   {
     title: "Data Analyst",
     company: "Dr. Prasanta Banerji Homeopathic Research Clinic",
-    period: "May 2026 - Jun 2026",
+    period: "Apr 2026 - Jul 2026",
     location: "Kolkata, India",
     summary:
       "Automated workflows and improved healthcare reporting quality.",
     bullets: [
-      "Automated workflows using Google Apps Script and Google Workspace.",
-      "Built healthcare data pipelines and improved reporting quality.",
-      "Generated analytical reports and improved data quality.",
+      "Saved 15+ hours per week of manual staff effort by building automated data pipelines with Google Apps Script and Google Workspace.",
+      "Reduced data-entry errors by 18% by identifying root causes and adding real-time validation checks.",
+      "Delivered structured weekly analytics reports on patient/treatment metrics and operational trends, supporting scheduling and inventory planning.",
     ],
   },
   {
@@ -38,8 +47,8 @@ const roles = [
     summary:
       "Supported enterprise applications through monitoring, incident resolution, and ITIL-based service management.",
     bullets: [
-      "Supported enterprise applications through monitoring and incident resolution.",
-      "Worked with ERP application support and ITIL-based service management.",
+      "Supported enterprise applications and monitored system performance, helping maintain ~99.9% uptime under ITIL incident management practices.",
+      "Triaged, documented, and escalated ERP application issues within SLA timelines with clear status summaries.",
     ],
   },
 ];

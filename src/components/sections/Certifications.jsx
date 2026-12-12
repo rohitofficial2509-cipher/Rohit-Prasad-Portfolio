@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { FiAward } from "react-icons/fi";
 
 const certifications = [
+  ["McKinsey Forward", "McKinsey & Company"],
   ["Claude 101", "Anthropic"],
   ["GenAI Powered Data Analytics Job Simulation", "Tata (Forage)"],
   ["Software Engineering 101", "Resume-listed certification"],

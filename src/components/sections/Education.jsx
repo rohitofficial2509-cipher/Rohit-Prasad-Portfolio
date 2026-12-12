@@ -5,13 +5,25 @@ const schools = [
     degree: "Master of Computer Applications",
     institution: "Indian Institute of Technology Patna & Indian Institute of Information Technology Ranchi",
     period: "Jan 2026 - Dec 2027",
-    detail: "Expected Dec 2027",
+    detail: "8.85 CPI",
   },
   {
     degree: "Bachelor of Computer Applications",
     institution: "Saroj Mohan Institute of Technology",
     period: "2022 - 2025",
     detail: "CGPA 7.27/10",
+  },
+  {
+    degree: "Higher Secondary (ISC - Commerce with Maths)",
+    institution: "The Bhawanipur Gujarati Education Society School, Kolkata",
+    period: "2021 - 2022",
+    detail: "72%",
+  },
+  {
+    degree: "Matriculation (CBSE)",
+    institution: "National High School, Kolkata",
+    period: "2019 - 2020",
+    detail: "85%",
   },
 ];
 

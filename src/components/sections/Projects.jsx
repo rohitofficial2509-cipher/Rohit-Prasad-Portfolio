@@ -7,8 +7,8 @@ const projects = [
     title: "Patient Registry & Registration Management System",
     type: "Healthcare Data System",
     description:
-      "A healthcare data management system built with Node.js, Express.js, and PostgreSQL for efficient querying and reporting.",
-    impact: ["Normalized PostgreSQL Schema", "RESTful Backend Architecture", "Modular Validation"],
+      "A structured healthcare data management system built with Node.js, Express.js, PostgreSQL, and SQL for queryable patient records.",
+    impact: ["Normalized Relational Schema", "Identity & Duplicate Checks", "Indexed Querying"],
     stack: ["Node.js", "Express.js", "PostgreSQL", "REST APIs"],
   },
   {
@@ -16,8 +16,8 @@ const projects = [
     title: "LIFECARE Clinic - Healthcare Appointment Management System",
     type: "Full-stack System",
     description:
-      "A real-time healthcare appointment management system built with React.js, Node.js, Express.js, and PostgreSQL.",
-    impact: ["Real-time Scheduling", "React Frontend", "PostgreSQL Database"],
+      "A full-stack scheduling and record-management application backed by relational PostgreSQL tables and REST APIs.",
+    impact: ["Appointment Scheduling", "Record Management", "REST APIs"],
     stack: ["React.js", "Node.js", "Express.js", "PostgreSQL"],
   },
   {
